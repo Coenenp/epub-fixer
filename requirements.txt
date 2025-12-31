@@ -1,0 +1,7 @@
+# EPUB Repair Tool v2.0 Requirements
+
+Pillow>=10.0.0
+Flask>=3.0.0
+
+# Installation:
+# pip install -r requirements.txt
